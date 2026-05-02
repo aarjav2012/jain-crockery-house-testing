@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jain Crockery House | Premium Kitchenware & Cookware</title>
+    <meta name="description" content="Shop premium stainless steel kitchenware, pressure cookers, kadhais, and complete dinner sets at Jain Crockery House. High quality, everyday Indian cooking.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container nav">
+            <a href="#" class="logo"><b>Jain Crockery House</b></a>
+            
+            <nav class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#about" class="nav-link">Our Story</a>
+                <a href="#products" class="nav-link">Trending</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="cart-btn" aria-label="Cart" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Premium Kitchenware for <span>Everyday Indian Cooking</span></h1>
+                <p>Discover a complete range of high-quality stainless steel items, reliable pressure cookers, and modern non-stick cookware designed for durability and elegance.</p>
+                <div style="display: flex; gap: 1rem;">
+                    <a href="#products" class="btn btn-primary">Shop the Collection</a>
+                    <a href="#about" class="btn btn-outline">Our Story</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="images/hero_kitchenware_1777697590348.png" alt="Premium kitchenware assortment on a counter" class="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section id="categories" class="section bg-surface">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Categories</h2>
+                <p>Explore our wide selection of essential kitchen tools and beautiful dinnerware sets tailored to your needs.</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card" onclick="location.href='#products'">
+                    <i class="fas fa-utensils category-icon"></i>
+                    <h3>Complete Dinner Sets</h3>
+                    <p class="text-muted" style="font-size: 0.9rem; margin-top: 0.5rem;">Steel & Opalware</p>
+                </div>
+                <div class="category-card" onclick="location.href='#products'">
+                    <i class="fas fa-temperature-arrow-up category-icon"></i>
+                    <h3>Pressure Cookers</h3>
+                    <p class="text-muted" style="font-size: 0.9rem; margin-top: 0.5rem;">Steel & Hard Anodized</p>
+                </div>
+                <div class="category-card" onclick="location.href='#products'">
+                    <i class="fas fa-bowl-food category-icon"></i>
+                    <h3>Woks & Kadhais</h3>
+                    <p class="text-muted" style="font-size: 0.9rem; margin-top: 0.5rem;">Heavy-bottom & Non-stick</p>
+                </div>
+                <div class="category-card" onclick="location.href='#products'">
+                    <i class="fas fa-fire-burner category-icon"></i>
+                    <h3>Non-Stick Cookware</h3>
+                    <p class="text-muted" style="font-size: 0.9rem; margin-top: 0.5rem;">Pans & Tavas</p>
+                </div>
+                <div class="category-card" onclick="location.href='#products'">
+                    <i class="fas fa-spoon category-icon"></i>
+                    <h3>Daily Essentials</h3>
+                    <p class="text-muted" style="font-size: 0.9rem; margin-top: 0.5rem;">Serving Spoons & Tools</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Promise -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>The Quality Promise</h2>
+                <p>We believe your kitchen deserves tools that last a lifetime without compromising on health or functionality.</p>
+            </div>
+            <div class="quality-features">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-weight-hanging"></i></div>
+                    <div class="feature-text">
+                        <h4>Heavy Gauge Steel</h4>
+                        <p>Our stainless steel products feature high-grade, thick material to prevent warping and ensure even heating.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-magnet"></i></div>
+                    <div class="feature-text">
+                        <h4>Induction-Friendly Bases</h4>
+                        <p>Modern flat-bottom cookware designed to work seamlessly on both gas stoves and induction cooktops.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+                    <div class="feature-text">
+                        <h4>Food-Grade Non-Stick</h4>
+                        <p>PFOA-free, multi-layered non-stick coating that requires less oil and ensures safe, healthy cooking.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                    <div class="feature-text">
+                        <h4>Long-lasting Durability</h4>
+                        <p>Built tough for the rigors of everyday Indian cooking, accompanied by reliable manufacturer warranties.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Our Shop -->
+    <section id="about" class="section bg-surface">
+        <div class="container about-grid">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Beautiful kitchen interior">
+            </div>
+            <div class="about-text">
+                <h2>A Legacy of Quality</h2>
+                <p>Established over two decades ago, Jain Crockery House has been a trusted physical storefront providing the finest kitchenware to countless families. We pride ourselves on understanding the specific needs of modern kitchens while honoring traditional cooking methods.</p>
+                <p>Today, we are taking our commitment to authenticity and reliable products to the digital space. Our online storefront is designed to offer you the same personalized service, high-quality curation, and trustworthy advice you’ve always experienced at our retail shop.</p>
+                <a href="#contact" class="btn btn-outline" style="margin-top: 1rem;">Visit Our Store</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section id="products" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Trending Products</h2>
+                <p>Discover our top-selling kitchenware, handpicked for quality and value.</p>
+            </div>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <span class="product-badge">Bestseller</span>
+                        <img src="images/product_dinner_set_1777697612786.png" alt="Premium Steel Dinner Set" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Complete Dinner Sets</span>
+                        <h3 class="product-title">Premium Stainless Steel 51-Piece Dinner Set</h3>
+                        <div class="product-footer">
+                            <span class="product-price">₹2,499</span>
+                            <button class="btn btn-primary" onclick="addToCart('Premium Dinner Set')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/product_pressure_cooker_1777697630578.png" alt="Stainless Steel Pressure Cooker" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Pressure Cookers</span>
+                        <h3 class="product-title">Inner Lid Stainless Steel Cooker - 3 Litre</h3>
+                        <div class="product-footer">
+                            <span class="product-price">₹1,850</span>
+                            <button class="btn btn-primary" onclick="addToCart('3L Pressure Cooker')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <span class="product-badge">New Arrival</span>
+                        <img src="images/product_kadhai_1777697647843.png" alt="Heavy-bottom Kadhai" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Woks & Kadhais</span>
+                        <h3 class="product-title">Heavy-Bottom Triply Stainless Steel Kadhai (2.5L)</h3>
+                        <div class="product-footer">
+                            <span class="product-price">₹1,450</span>
+                            <button class="btn btn-primary" onclick="addToCart('Triply Kadhai')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/product_tava_1777697664204.png" alt="Non-Stick Tava" class="product-img">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Non-Stick Cookware</span>
+                        <h3 class="product-title">Premium Non-Stick Dosa Tava (28cm, Induction Base)</h3>
+                        <div class="product-footer">
+                            <span class="product-price">₹899</span>
+                            <button class="btn btn-primary" onclick="addToCart('Non-Stick Tava')">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section bg-surface">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+                <p>Don't just take our word for it. Hear from the families who trust Jain Crockery House.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"I bought my first stainless steel dinner set from their shop 15 years ago, and it still looks brand new. The quality is simply unmatched. Highly recommend!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">R</div>
+                        <div>
+                            <h4>Rajesh Sharma</h4>
+                            <span class="text-muted">Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Their heavy-bottom kadhai is exactly what I needed for Indian curries. It doesn't burn the food and cleaning is a breeze. Great addition to my kitchen."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">P</div>
+                        <div>
+                            <h4>Priya Gupta</h4>
+                            <span class="text-muted">Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">"Ordered a 3L pressure cooker online. Delivery was fast, and the packaging was excellent. The cooker feels solid and safe to use daily."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div>
+                            <h4>Ankit Verma</h4>
+                            <span class="text-muted">Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Join the Jain Crockery Family</h2>
+                <p>Subscribe to our newsletter to get updates on new arrivals, exclusive offers, and kitchen tips.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="color: white; margin-bottom: 1rem; display: inline-block;"><b>Jain Crockery House</b></a>
+                    <p style="color: var(--color-metallic-dark); margin-bottom: 1.5rem; line-height: 1.5;">Your premier destination for high-quality kitchenware, stainless steel items, and modern cookware. Built on trust, driven by quality.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="#home" class="footer-link">Home</a>
+                        <a href="#categories" class="footer-link">Shop Categories</a>
+                        <a href="#about" class="footer-link">Our Story</a>
+                        <a href="#products" class="footer-link">Trending Items</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contact & Location</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>Opposite Mahatma Gandhi School,<br>Rampura Bazar, Rampura, Kota,<br>Rajasthan 324006</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <p>+91 75972 22005</p>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <p>info@jaincrockery.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Bulk Inquiries</h3>
+                    <p style="color: var(--color-metallic-dark); margin-bottom: 1rem; font-size: 0.95rem;">Looking for wholesale or bulk orders for catering and gifting?</p>
+                    <a href="https://wa.me/917597222005" target="_blank" class="btn" style="background-color: #25D366; color: white; border: none; width: 100%;"><i class="fab fa-whatsapp" style="margin-right: 0.5rem; font-size: 1.2rem;"></i> Chat on WhatsApp</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Jain Crockery House. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="modal-overlay" id="cart-modal">
+        <div class="modal-content">
+            <i class="fas fa-check-circle modal-icon"></i>
+            <h3>Added to Cart!</h3>
+            <p id="modal-product-name" style="margin: 1rem 0; color: var(--color-slate);"></p>
+            <button class="btn btn-primary modal-close" onclick="closeModal()">Continue Shopping</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
